@@ -1,5 +1,7 @@
 {
-  "version": "1.2.0.0",
-  "url_descarga": "https://tecnoversemusic.com/update/TecnoVerseMusic.exe",
-  "mensaje": "Hay una nueva versión disponible"
+  "version": "2.3.2.0",
+  "url_descarga": "https://github.com/tecnoverse23-sys/Tecnoverse-Music-Version/releases/download/untagged-ae1c6619a326d4f70618/TecnoMusic-2.3.2.0.zip",
+  "sha256": "e4e975af2a4491b1cc5dbe3932543d188387e47228714d263837e4941440a770",
+  "mensaje": "Actualizaci?n autom?tica de TecnoMusic 2.3.2.0",
+  "fecha": "2026-12-04T01:45:10.206Z"
 }
