@@ -1,7 +1,7 @@
 {
-  "version": "2.3.2.2",
-  "url_descarga": "https://github.com/tecnoverse23-sys/Tecnoverse-Music-Version/releases/download/v2.3.2.2/TecnoMusic-2.3.2.2.zip",
-  "sha256": "7eed4da1bbe4f01b19d5173b980091001b66b4194d4547a840a96c89b8206b72",
-  "mensaje": "Actualizaci?n autom?tica de TecnoMusic 2.3.2.2",
-  "fecha": "2026-12-04T02:24:07.053Z"
+    "version":  "2.3.3",
+    "url_descarga":  "https://github.com/tecnoverse23-sys/Tecnoverse-Music-Version/releases/download/v2.3.3/TecnoMusic-2.3.3.zip",
+    "sha256":  "63f6c708639a4adb36c8000e56db7035883f98eb15decf732241231e953c9112",
+    "mensaje":  "Actualización estable de TecnoMusic 2.3.3",
+    "fecha":  "2026-12-04T23:20:53Z"
 }
