@@ -1,7 +1,8 @@
 {
-    "version":  "2.4.1.0",
-    "url_descarga":  "https://github.com/tecnoverse23-sys/Tecnoverse-Music-Version/blob/main/release/download/v2.4.1.0/TecnoMusic-Setup-2.4.1.0.zip",
-    "sha256":  "63f6c708639a4adb36c8000e56db7035883f98eb15decf732241231e953c9112",
-    "mensaje":  "Actualización estable de TecnoMusic 2.4.1.0",
-    "fecha":  "2026-12-04T23:20:53Z"
+  "version": "2.4.1",
+  "url_descarga": "https://github.com/tecnoverse23-sys/Tecnoverse-Music-Version/blob/main/release/download/v2.4.1.0/TecnoMusic-Setup-2.4.1.0.exe",
+  "sha256": "977986257641ffe20597e4292c367ad1334f91ae65d93e66721af834c59ce598",
+  "mensaje": "Actualización estable de TecnoMusic 2.4.1",
+  "fecha": "2026-12-05T16:36:42Z"
 }
+
